@@ -1,0 +1,34 @@
+# Node modules
+frontend/node_modules
+
+# Vite / build outputs
+frontend/dist
+
+# Logs
+*.log
+backend/logs
+
+# Python cache
+**/__pycache__
+**/*.py[cod]
+
+# Environment files
+*.env
+backend/.env
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Test output
+coverage/
+playwright-report/
+test-results/
+
+# OS files
+.DS_Store
+Thumbs.db
